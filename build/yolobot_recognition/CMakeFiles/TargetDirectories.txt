@@ -1,0 +1,9 @@
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/uninstall.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/yolobot_recognition_uninstall.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/test.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/edit_cache.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/rebuild_cache.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/list_install_components.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/install.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/install/local.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_recognition/CMakeFiles/install/strip.dir

@@ -1,0 +1,15 @@
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/ament_index/resource_index/package_run_dependencies/yolobot_recognition
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/ament_index/resource_index/parent_prefix_path/yolobot_recognition
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/environment/ament_prefix_path.sh
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/environment/ament_prefix_path.dsv
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/environment/path.sh
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/environment/path.dsv
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/local_setup.bash
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/local_setup.sh
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/local_setup.zsh
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/local_setup.dsv
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/package.dsv
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/ament_index/resource_index/packages/yolobot_recognition
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/cmake/yolobot_recognitionConfig.cmake
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/cmake/yolobot_recognitionConfig-version.cmake
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/install/yolobot_recognition/share/yolobot_recognition/package.xml

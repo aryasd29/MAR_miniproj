@@ -1,0 +1,9 @@
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/uninstall.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/yolobot_control_uninstall.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/test.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/edit_cache.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/rebuild_cache.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/list_install_components.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/install.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/install/local.dir
+/home/pes2ug23cs096/Autonomous-robot-for-fire-detection/build/yolobot_control/CMakeFiles/install/strip.dir
